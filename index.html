@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divide and Conquer - Máximo de un Arreglo</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🚀 Divide and Conquer - Número Máximo</h1>
+
+        <div class="panel">
+
+            <div class="controls">
+
+                <input
+                    type="number"
+                    id="numberInput"
+                    placeholder="Agregar número">
+
+                <button onclick="addNumber()">
+                    Agregar
+                </button>
+
+                <button onclick="findMaximum()">
+                    Buscar Máximo
+                </button>
+
+                <button onclick="generateRandomArray()">
+                    Generar Aleatorio
+                </button>
+
+            </div>
+
+            <div class="array-container">
+                <h2>Arreglo Actual</h2>
+                <div id="arrayView"></div>
+            </div>
+
+            <div class="result-section">
+
+                <h2>Resultado</h2>
+
+                <div id="result">
+                    Esperando ejecución...
+                </div>
+
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <h3>Divisiones</h3>
+                    <span id="divisions">0</span>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Comparaciones</h3>
+                    <span id="comparisons">0</span>
+                </div>
+
+            </div>
+
+            <div class="process-section">
+
+                <h2>Proceso Recursivo</h2>
+
+                <div id="process"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="JS/script.js"></script>
+
+</body>
+
+</html>
